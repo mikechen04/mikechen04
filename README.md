@@ -1,5 +1,5 @@
 # 💫 About Me:
-Computer Science B.S. Major @ UCSC<br><br>Actively seeking a job/internship!
+Bachelors CS @ UCSC (Graduated '26)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mike-chen-163733254)
